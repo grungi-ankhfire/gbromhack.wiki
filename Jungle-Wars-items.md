@@ -14,8 +14,7 @@ The first identified item (the first pants, ぬののパンツ [Cloth pants]) ca
 | ``0x0000`` | 1     | Item type |
 | ``0x0001`` | 1     | Item target ? |
 | ``0x0002`` | 1     | Effect magnitude |
-| ``0x0003`` | 1     | Purchase price (selling price is `floor(purchase_price * 0.75)`) |
-| ``0x0004`` | 1     | ? |
+| ``0x0003`` | 2     | Purchase price stored in little endian (so flip the bytes to get actual price) (selling price is `floor(purchase_price * 0.75)`) |
 | ``0x0005`` | N     | Item name |
 
 ## Item types values
