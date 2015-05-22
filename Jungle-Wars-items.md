@@ -1,4 +1,9 @@
+
+
 ## Items memory layout
+
+Each item starts with a header of 5 bytes, then has its name, terminated by a ``0xFF`` termination byte.
+The first identified item (the first pants, ぬののパンツ [Cloth pants]) can be found at offset ``0x10971`` in the original ROM.
 
 | Offset     | Bytes | Meaning  |
 |:----------:|:-----:| -------- |
