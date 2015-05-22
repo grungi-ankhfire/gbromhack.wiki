@@ -1,3 +1,3 @@
 Welcome to the gbromhack wiki!
 
-[[Jungle Wars|JungleWars]]
+[[Jungle Wars|Jungle-Wars]]
