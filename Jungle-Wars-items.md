@@ -1,6 +1,7 @@
 ## Reference for items
 
 Usable items - <http://www29.atwiki.jp/jwars/pages/17.html>
+
 Equipment - <http://www29.atwiki.jp/jwars/pages/19.html>
 
 ## Items memory layout
