@@ -29,3 +29,12 @@ The first identified item (the first pants, ぬののパンツ [Cloth pants]) ca
 
 There is probably a value for each slot of equipment, for both Mio and Boy (Sasuke cannot be equipped with anything):
 Head, Body, Arm, Foot, Other
+
+## Items map
+
+| Start | End | Bytes | Item |
+|:----------:|:----------:|:-----:|:-------- |
+| ``0x10971`` | ``0x1097C`` |  ?   | ぬののパンツ |
+| ``0x1097D`` | ``0x10988`` |  ?   | かわのパンツ |
+
+
