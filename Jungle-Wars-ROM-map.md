@@ -1,3 +1,4 @@
+``0x00000`` - ``0x37FFF`` : Unknown
 
 ``0x38000`` - ``0x3BFEA`` : Script
 
