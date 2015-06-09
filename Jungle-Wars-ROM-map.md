@@ -1,6 +1,8 @@
-``0x00000`` - ``0x37FFF`` : Unknown
+``0x00000`` - ``0x108AD`` : Unknown
 
-``0x108ae`` - ``0x?????`` : Items
+``0x108AE`` - ``0x10D16`` : Items
+
+``0x10D17`` - ``0x37FFF`` : Unknown
 
 ``0x38000`` - ``0x3BFEA`` : Script
 
