@@ -1,6 +1,16 @@
+## Bank 0 ``0x00000`` - ``0x03FFF``
+
 ``0x00000`` - ``0x0014F`` : ROM header
 
 ``0x00150`` - ``0x108AD`` : Unknown
+
+## Bank 1 ``0x04000`` - ``0x07FFF``
+
+``0x04000`` - ``0x07CAA`` : Script
+
+``0x07CAA`` - ``0x07FFF`` : Unknown
+
+## Bank 2+ ``0x08000`` - ``0x3FF5F``
 
 ``0x108AE`` - ``0x10D16`` : Items
 
