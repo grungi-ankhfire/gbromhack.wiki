@@ -1,4 +1,6 @@
-``0x00000`` - ``0x108AD`` : Unknown
+``0x00000`` - ``0x0014F`` : ROM header
+
+``0x00150`` - ``0x108AD`` : Unknown
 
 ``0x108AE`` - ``0x10D16`` : Items
 
