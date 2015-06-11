@@ -16,6 +16,15 @@
 
 ``0x10D17`` - ``0x37FFF`` : Unknown
 
+## Bank 14 ``0x38000`` - ``0x3BFFF``
+
 ``0x38000`` - ``0x3BFEA`` : Script
 
-``0x3BFEB`` - ``0x3FF5F`` : Unknown
+``0x3BFEB`` - ``0x3BFFF`` : Unknown
+
+## Bank 15 ``0x3C000`` - ``0x3FF5F``
+
+``0x3C000`` - ``0x3DFFF`` : Main character sprites
+
+``0x3E000`` - ``0x3FF5F`` : Unknown
+
